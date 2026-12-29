@@ -1,0 +1,100 @@
+html,
+body {
+	height: 100%;
+}
+
+@font-face {
+	font-family: 'Cakra';
+	font-style: normal;
+	font-weight: 700;
+	src: url('#lib/fonts/Cakra-Normal.woff2') format('woff2');
+}
+
+@font-face {
+	font-family: 'Violet Sans';
+	font-style: normal;
+	font-weight: 400;
+	src: url('#lib/fonts/VioletSans-Regular.woff2') format('woff2');
+}
+
+:root {
+	--c-bg: #2571da;
+	--c-text: #fff;
+	--c-accent: #ff7700;
+
+	--c-bg-overlay: rgb(from var(--c-bg) r g b / 0.9);
+	--c-text-transparent: rgb(from var(--c-text) r g b / 0.3);
+
+	--f-display: 'Cakra', sans-serif;
+	--f-body: 'Violet Sans', sans-serif;
+
+	font-size: 1rem;
+	background-color: var(--c-bg);
+	color: var(--c-text);
+	font-family: var(--f-body);
+}
+
+.commentary {
+	--c-accent: #e63772;
+}
+
+/* Set on both, or commentary would inherit the one already calculated from orange */
+:root,
+.commentary {
+	--c-accent-transparent: rgb(from var(--c-accent) r g b / 0.5);
+}
+
+h1 {
+	font-size: 2.25rem;
+	line-height: 1.3em;
+	font-family: var(--f-display);
+}
+
+h2,
+h3 {
+	font-size: 1.75rem;
+	line-height: 1.3em;
+}
+
+h4,
+p {
+	line-height: 1.5em;
+}
+
+a {
+	color: var(--c-text);
+	text-decoration: none;
+}
+
+picture {
+	display: contents;
+
+	source {
+		display: none; /* otherwise each one adds a gap in flex and grid layouts */
+	}
+}
+
+button {
+	padding: 0;
+	border: 0;
+	background: none;
+	color: inherit;
+	font: inherit;
+	cursor: pointer;
+}
+
+.prose {
+	& > * + * {
+		margin-block-start: 1em;
+		margin-block-end: 1em;
+	}
+	& > * + :is(h2, h3, h4) {
+		margin-block-start: 2.25em;
+	}
+	& > :is(h2, h3, h4) + * {
+		margin-block-start: 0.6em;
+	}
+	& > :is(h1, h2, h3) + :is(h2, h3, h4) {
+		margin-block-start: 0.75em;
+	}
+}
