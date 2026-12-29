@@ -1,6 +1,6 @@
 <script lang="ts">
 	import type { Store } from '#lib/scripts/stores.ts';
-	import MapDebug from './MapDebug.svelte';
+	// import MapDebug from './MapDebug.svelte';
 	import MapMarker from './MapMarker.svelte';
 
 	interface Props {
@@ -66,7 +66,7 @@
 		/>
 	{/each}
 
-	{#if import.meta.env.DEV}<MapDebug />{/if}
+	<!-- {#if import.meta.env.DEV}<MapDebug />{/if} -->
 </div>
 
 <style>
