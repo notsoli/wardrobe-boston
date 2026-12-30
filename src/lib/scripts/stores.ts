@@ -564,6 +564,29 @@ export const commentary: Store[] = [
 		position: { x: 390, y: 270 },
 		gallery: [],
 		purchases: []
+  },
+  {
+		slug: 'boomerangs-central',
+		name: 'Boomerangs',
+		neighborhood: 'Cambridge (Central)',
+		price: {
+			text: '$5-20+',
+			range: [0, 1]
+		},
+		type: {
+			consignment: false,
+			vintage: false,
+			thrift: true,
+			retail: false
+		},
+		description: 'True thrift prices with the curation of something much more expensive, and doing good for the community. Nearly made the main lists; only downside is a small selection.',
+		position: { x: 430, y: 280 },
+    gallery: [{
+      file: "store.jpg",
+      alt: "A large room with a brick wall reading 'EMPOWERING YOUTH TO TAKE CHARGE OF THEIR LIVES'. There are racks of clothing stacked along the walls, with a small display of framed art and vinyl in the center. There are many people browsing the racks.",
+      caption: "Despite having a small clothing selection, Boomerangs also offers secondhand vinyl, art, books, and furniture, with similarly good curation."
+		}],
+		purchases: []
 	},
 	{
 		slug: 'goodwill-central',
@@ -579,7 +602,7 @@ export const commentary: Store[] = [
 			thrift: true,
 			retail: false
 		},
-		description: 'Small and bad thrift selection, go only if you’re hitting others in the area.',
+		description: 'Small and bad thrift selection. Go only if you’re hitting others in the area.',
 		position: { x: 430, y: 290 },
 		gallery: [],
 		purchases: []
@@ -695,6 +718,46 @@ export const commentary: Store[] = [
 			}
 		],
 		purchases: []
+  },
+  {
+		slug: 'concepts',
+		name: 'Concepts',
+		neighborhood: 'Back Bay (Newbury)',
+		price: {
+			text: '$100-1000+',
+			range: [2, 3]
+		},
+		type: {
+			consignment: false,
+			vintage: false,
+			thrift: false,
+			retail: true
+		},
+		description:
+			'Menswear retailer loosely centered around sneakers and designer streetwear. Another example of the Boston trend of good brand selection, but poor curation.',
+		position: { x: 590, y: 380 },
+		gallery: [],
+		purchases: []
+	},
+  {
+		slug: 'y2-house',
+		name: 'Y2 HOUSE',
+		neighborhood: 'Back Bay (Newbury)',
+		price: {
+			text: '$100-1000+',
+			range: [2, 3]
+		},
+		type: {
+			consignment: false,
+			vintage: false,
+			thrift: false,
+			retail: true
+		},
+		description:
+			'A retailer stocking clean, uninteresting clothing from a set of brands not typically known for their minimalism: MM6, Vivienne Westwood, Diesel, etc. Shockingly good Guidi selection.',
+		position: { x: 560, y: 395 },
+		gallery: [],
+		purchases: []
 	},
 	{
 		slug: 'retelle',
@@ -710,8 +773,8 @@ export const commentary: Store[] = [
 			thrift: false,
 			retail: false
 		},
-		description: 'Fairly uninteresting consignment for not great prices.',
-		position: { x: 540, y: 400 },
+		description: 'Boring consignment for not great prices.',
+		position: { x: 540, y: 405 },
 		gallery: [],
 		purchases: []
 	},
@@ -747,7 +810,7 @@ export const commentary: Store[] = [
 		neighborhood: 'Brookline (Coolidge Corner)',
 		price: {
 			text: '$10-80+',
-			range: [1, 2]
+			range: [1, 1]
 		},
 		type: {
 			consignment: false,
