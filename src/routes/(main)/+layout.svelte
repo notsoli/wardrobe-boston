@@ -57,6 +57,11 @@
 			); /* "Wardrobe" is about 4.8em wide */
 			white-space: normal;
 			width: min-content;
+
+			/* itty bitty phones */
+			@media (width < 390px) {
+				font-size: min(3rem, (100vw - var(--margin-left) - var(--margin-right)) / 6);
+			}
 		}
 	}
 

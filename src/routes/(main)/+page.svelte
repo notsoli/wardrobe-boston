@@ -118,5 +118,14 @@
 		@media (width < 1000px) {
 			margin: 1rem 0;
 		}
+
+		/* itty bitty phones */
+		@media (width < 390px) {
+			a,
+			.bracket {
+				font-size: 1.375rem;
+				padding: 0.25rem 0;
+			}
+		}
 	}
 </style>
